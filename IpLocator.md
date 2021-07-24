@@ -30,5 +30,7 @@ despliegue desde docker compose
 ## Test:
 
 ## Arquitectura
+![](https://github.com/andrumesa/ipLocator/blob/master/src/main/resources/static/ipLocator.png)
+
 [![test ](http://i3.ytimg.com/vi/TcTSqhpm80Y/hqdefault.jpg)](https://www.youtube.com/watch?v=TcTSqhpm80Y&t=151s)
 
