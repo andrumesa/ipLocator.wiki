@@ -1,4 +1,3 @@
-# IpLocator
 
 1. Dada una dirección IP, encontrar el país al que pertenece y mostrar:
 a. El nombre y código ISO del país
