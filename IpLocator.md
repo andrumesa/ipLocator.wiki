@@ -1,14 +1,10 @@
-
-1. Dada una dirección IP, encontrar el país al que pertenece y mostrar:
+# Funcionalidades
+El componente permite
+1. Dada una dirección IP, encuentra el país al que pertenece y muestra:
 a. El nombre y código ISO del país
 b. Moneda local y su cotización actual en dólares o euros.
-2. Ban/Blacklist de una IP: marcar la ip en una lista negra no permitiéndole consultar el
-la información del punto 1.
-
-
-La aplicación deberá hacer un uso racional de las APIs, evitando hacer llamadas
-innecesarias.
-La aplicación no deberá perder su estado ante un shutdown.
+2. Ban/Blacklist de una IP: marca las ip en una lista negra no permitiéndole consultar el
+la información del 1.
 
 ## Configuracion:
 1) En el archivo de propiedades  (.. src/main/resources/application.properties) en la linea 5 configurar el token de Fixer de acuerdo al sitio https://fixer.io/
@@ -26,6 +22,11 @@ docker build --tag=iplocator:latest .
 
 
 despliegue desde docker compose
+
+## requerimientos no funcionales
+La aplicación deberá hacer un uso racional de las APIs, evitando hacer llamadas
+innecesarias.
+La aplicación no deberá perder su estado ante un shutdown.
 
 ## Test:
 
