@@ -1,1 +1,7 @@
-Welcome to the ipLocator wiki!
+
+
+# Intalacion:
+
+# Arquitectura
+
+# Test:
