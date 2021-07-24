@@ -1,4 +1,4 @@
-# Funcionalidades
+##  Funcionalidades
 El componente permite
 1. Dada una dirección IP, encuentra el país al que pertenece y muestra:
 a. El nombre y código ISO del país
