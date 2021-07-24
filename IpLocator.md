@@ -27,13 +27,13 @@ desde la raiz del proyecto (./ipLocator)
 
 
 
-##Documentacion técnica
+## Documentacion técnica
 ### Requerimientos no funcionales
 La aplicación deberá hacer un uso racional de las APIs, evitando hacer llamadas
 innecesarias.
 La aplicación no deberá perder su estado ante un shutdown.
 ### Arquitectura
 ![](https://github.com/andrumesa/ipLocator/blob/master/src/main/resources/static/ipLocator.png)
-###Test:
+### Test:
 [![test ](http://i3.ytimg.com/vi/TcTSqhpm80Y/hqdefault.jpg)](https://www.youtube.com/watch?v=TcTSqhpm80Y&t=151s)
 
