@@ -9,10 +9,9 @@ la información del 1.
 ## Configuracion:
 1) En el archivo de propiedades  (.. src/main/resources/application.properties) en la linea 5 configurar el token de Fixer de acuerdo al sitio https://fixer.io/
 
-2) En el archivo de propiedades configurar los parametros de baneo de ips
-
-ban.hits=2
-ban.limitTime=3000 
+2) En el archivo de propiedades configurar los parametros de baneo de ips* 
+* ban.hits=2
+* ban.limitTime=3000 
 
 si se reciben mas de 2 (ban.hits) invocaciones del servicio con la misma ip en 3 segundos (3000ms ban.limitTime) se banea la ip
 
