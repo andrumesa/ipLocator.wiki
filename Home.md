@@ -1,7 +1,7 @@
+# IpLocator:
 
+## Intalacion:
 
-# Intalacion:
+## Arquitectura
 
-# Arquitectura
-
-# Test:
+## Test:
