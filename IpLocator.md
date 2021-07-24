@@ -20,7 +20,7 @@ ban.limitTime=3000
 
 si se reciben mas de 2 (ban.hits) invocaciones del servicio con la misma ip en 3 segundos (3000ms ban.limitTime) se banea la ip
 
-## Intalacion
+## Instalacion
 mvn clean package
 docker build --tag=iplocator:latest .
 
