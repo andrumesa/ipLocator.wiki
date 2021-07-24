@@ -15,13 +15,14 @@ la información del 1.
 * ban.hits=2
 * ban.limitTime=3000 
 
-
 ## Instalacion
-mvn clean package
-docker build --tag=iplocator:latest .
-
-
-despliegue desde docker compose
+desde la raiz del proyecto (./ipLocator)
+1. correr en la consola `mvn clean package`
+2. copiar el jar ./target/ipLocator-0.0.1-SNAPSHOT.jar
+3. navegar a ./src/main/docker
+4. pegar el jar ipLocator-0.0.1-SNAPSHOT.jar
+5. correr en la consola `docker build --tag=iplocator:latest .`
+6. correr en la consola `docker-compose up`
 
 ## Requerimientos no funcionales
 La aplicación deberá hacer un uso racional de las APIs, evitando hacer llamadas
