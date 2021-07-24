@@ -19,5 +19,5 @@ despliegue desde docker compose
 ## Test:
 
 ## Arquitectura
-[![test ](https://img.youtube.com/vi/TcTSqhpm80Y&t=151s/0.jpg)](https://www.youtube.com/watch?v=TcTSqhpm80Y&t=151s)
+[![test ](http://i3.ytimg.com/vi/TcTSqhpm80Y/hqdefault.jpg)](https://www.youtube.com/watch?v=TcTSqhpm80Y&t=151s)
 
