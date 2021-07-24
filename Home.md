@@ -13,7 +13,7 @@ La aplicación no deberá perder su estado ante un shutdown.
 
 ## Intalacion:
 Configuracion:
-1) En el archivo de propiedades (.. src/main/resources/application.properties) configurar el token de Fixer de acuerdo al sitio https://fixer.io/
+1) En el archivo de propiedades  (.. src/main/resources/application.properties) en la linea 5 configurar el token de Fixer de acuerdo al sitio https://fixer.io/
 
 despliegue desde docker compose
 
