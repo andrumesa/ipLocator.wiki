@@ -24,13 +24,14 @@ desde la raiz del proyecto (./ipLocator)
 5. correr en la consola `docker build --tag=iplocator:latest .`
 6. correr en la consola `docker-compose up`
 
-## Requerimientos no funcionales
+
+
+
+##Documentacion técnica
+### Requerimientos no funcionales
 La aplicación deberá hacer un uso racional de las APIs, evitando hacer llamadas
 innecesarias.
 La aplicación no deberá perder su estado ante un shutdown.
-
-
-### Documentacion técnica
 ### Arquitectura
 ![](https://github.com/andrumesa/ipLocator/blob/master/src/main/resources/static/ipLocator.png)
 ###Test:
