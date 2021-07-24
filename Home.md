@@ -6,6 +6,11 @@ b. Moneda local y su cotización actual en dólares o euros.
 2. Ban/Blacklist de una IP: marcar la ip en una lista negra no permitiéndole consultar el
 la información del punto 1.
 
+
+La aplicación deberá hacer un uso racional de las APIs, evitando hacer llamadas
+innecesarias.
+La aplicación no deberá perder su estado ante un shutdown.
+
 ## Intalacion:
 Configuracion:
 
