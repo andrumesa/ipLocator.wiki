@@ -23,7 +23,7 @@ docker build --tag=iplocator:latest .
 
 despliegue desde docker compose
 
-## requerimientos no funcionales
+## Requerimientos no funcionales
 La aplicación deberá hacer un uso racional de las APIs, evitando hacer llamadas
 innecesarias.
 La aplicación no deberá perder su estado ante un shutdown.
