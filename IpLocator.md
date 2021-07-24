@@ -27,8 +27,8 @@ desde la raiz del proyecto (./ipLocator)
 
 ## Documentacion técnica
 ### Requerimientos no funcionales
-* La aplicación hace uso racional de las APIs, evitando hacer llamadas innecesarias a los apis externos:se incorporo un patron cadena de responsabilidad para realizar el procesamiento de cada llamado de los apis externos, de manera que si falla el llamado de un api, termina el flujo de procesamiento evitando hacer el llamado de los apis siguientes.
-* La aplicación no pierde su estado ante un shutdown. adicionalmente se expone un  api get (/bannedIp) enb el cual se puede revisar las ip's baneadas
+* ** La aplicación hace uso racional de las APIs, evitando hacer llamadas innecesarias a los apis externos:** se incorporo un patron cadena de responsabilidad para realizar el procesamiento de cada llamado de los apis externos, de manera que si falla el llamado de un api, termina el flujo de procesamiento evitando hacer el llamado de los apis siguientes.
+* **La aplicación no pierde su estado ante un shutdown.** adicionalmente se expone un  api get (/bannedIp) enb el cual se puede revisar las ip's baneadas
 ### Arquitectura
 ![](https://github.com/andrumesa/ipLocator/blob/master/src/main/resources/static/ipLocator.png)
 ### Test:
