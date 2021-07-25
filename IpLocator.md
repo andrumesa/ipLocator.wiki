@@ -54,7 +54,7 @@ desde la raiz del proyecto (./ipLocator)
 
 ### Arquitectura del componente
 
-![](https://i.gifer.com/FlP1.gif)
+![](https://i.gifer.com/FlP1.mp4)
 
 * El componente requeire para su funcionamiento la base de datos  que almacena las ip baneadas y la lista de paises con los tipos de moneda por pais
 * Adicionalmente requiere  los servicios externos de http://data.fixer.io/api/latest para recuperar las tazas de cambio, y https://api.ip2country.info/ip? para recuperar la localizacion geográfica de las ip's.
