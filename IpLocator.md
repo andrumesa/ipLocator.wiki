@@ -57,9 +57,9 @@ Peticiones de servicios
 
 #### IpInfo
 
--METODO:POST
--URL:http://localhost:8080/ipInfo
--BODY: `{
+* METODO:POST
+* URL:http://localhost:8080/ipInfo
+* BODY: `{
   "ip": "5.2.69.50",
   "content": "!"
 }`
