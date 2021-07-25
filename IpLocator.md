@@ -67,7 +67,9 @@ desde la raiz del proyecto (./ipLocator)
 
 ### Peticiones de servicios
 
-#### IpInfo
+***
+
+#### 1 IpInfo
 
 * METODO:POST
 * URL:http://localhost:8080/ipInfo
@@ -166,7 +168,10 @@ Respose:
   "result": false,
   "message": "=>FAILED:Can not retrieve Country Info,this ip is not valid"
 }`
-*  Peticion fallida por ip baneada: :no_good:
+
+
+***
+
 
 #### bannedIp
 
@@ -178,6 +183,10 @@ Respose:
     "ip": "23.129.64.132"
   }
 ]`
+
+
+***
+
 
 #### currencyByCountry
 
@@ -219,6 +228,10 @@ Respose:
     "currency": "New Zealand Dollars",
     "code": "NZD"
   } . . .]`
+
+
+***
+
 
 ### Test:
 ![](https://media.giphy.com/media/YH3tZjmEmjy6Y/giphy.gif)
