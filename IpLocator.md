@@ -45,7 +45,7 @@ desde la raiz del proyecto (./ipLocator)
 * se creo un handler de la cadena de responsabilidad para cada fuente de informacion 
 
 
-![](https://github.com/andrumesa/ipLocator/blob/master/src/main/resources/static/ipLocator.png)
+![](https://github.com/andrumesa/ipLocator/blob/master/src/main/resources/static/images/components.png)
 
 ### Test:
 [![test ](http://i3.ytimg.com/vi/TcTSqhpm80Y/hqdefault.jpg)](https://www.youtube.com/watch?v=TcTSqhpm80Y&t=151s)
