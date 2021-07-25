@@ -55,7 +55,7 @@ desde la raiz del proyecto (./ipLocator)
 
 Peticiones de servicios
 
-1)IpInfo
+#### IpInfo
 
 -METODO:POST
 -URL:http://localhost:8080/ipInfo
