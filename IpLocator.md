@@ -20,6 +20,7 @@ la información del 1.
 * ban.limitTime=3000 
 
 ## Instalacion
+![](https://i.gifer.com/NRXA.mp4)
 desde la raiz del proyecto (./ipLocator)
 1. correr en la consola `mvn clean package`
 2. copiar el jar ./target/ipLocator-0.0.1-SNAPSHOT.jar
