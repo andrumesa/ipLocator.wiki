@@ -63,6 +63,17 @@ Peticiones de servicios
   "ip": "5.2.69.50",
   "content": "!"
 }`  , la propiedad content en este momento no tiene ninguna funcionalidad
+* RESPONSE: `{
+  "ip": "5.2.69.50",
+  "content": "!",
+  "isoCountryCode": "NL",
+  "countryName": "Netherlands",
+  "baseCurrency": "EUR",
+  "date": "2021-07-25T03:24:09.606+00:00",
+  "rates": null,
+  "result": false,
+  "message": "=>ACCEPTED:Country info retrieved=>ACCEPTED:currency Info retrieved=>FAILED:Can not retrieve Rates info You have not supplied a valid API Access Key. [Technical Support: support@apilayer.com]"
+}`
 
 
 
