@@ -146,7 +146,7 @@ Respose:
   "message": "=>TOO_MANY_REQUESTS:too many request with this ip"
 }`
 
-*  Peticion fallida por mala ip o no encontrada :thumbsdown
+*  Peticion fallida por mala ip o no encontrada :thumbsdown:
 
 Request:
 `{
