@@ -34,7 +34,7 @@ desde la raiz del proyecto (./ipLocator)
 
 ## Documentacion técnica
 
-![](https://foofighter1111.files.wordpress.com/2012/05/bttfii_2.jpg)
+![](https://media.tenor.com/images/ea35674d259dadf1c016ee43e2ac9b9a/tenor.gif)
 
 ### Requerimientos no funcionales
 * **La aplicación hace uso racional de las APIs, evitando hacer llamadas innecesarias a los apis externos:** se incorporo un patron cadena de responsabilidad para realizar el procesamiento de cada llamado de los apis externos, de manera que si falla el llamado de un api, termina el flujo de procesamiento evitando hacer el llamado de los apis siguientes.
