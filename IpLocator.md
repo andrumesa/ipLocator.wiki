@@ -173,7 +173,7 @@ Respose:
 ***
 
 
-#### bannedIp
+#### 2 bannedIp
 
 * METODO:GET
 * URL:http://localhost:8080/bannedIp
@@ -188,7 +188,7 @@ Respose:
 ***
 
 
-#### currencyByCountry
+#### 3 currencyByCountry
 
 * METODO:GET
 * URL:http://localhost:8080/currencyByCountry
