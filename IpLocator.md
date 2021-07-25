@@ -146,6 +146,26 @@ Respose:
   "message": "=>TOO_MANY_REQUESTS:too many request with this ip"
 }`
 
+*  Peticion fallida por mala ip o no encontrada :thumbsdown
+
+Request:
+`{
+  "ip": "5.2.69.D",
+  "content": "!"
+}`
+
+Respose:
+`{
+  "ip": "5.2.69.D",
+  "content": "!",
+  "isoCountryCode": null,
+  "countryName": null,
+  "baseCurrency": null,
+  "date": "2021-07-24T20:00:21.017+00:00",
+  "rates": null,
+  "result": false,
+  "message": "=>FAILED:Can not retrieve Country Info,this ip is not valid"
+}`
 
 ### Test:
 ![](https://media.giphy.com/media/YH3tZjmEmjy6Y/giphy.gif)
