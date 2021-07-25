@@ -10,7 +10,7 @@ b. Moneda local y su cotización actual en dólares o euros.
 la información del 1.
 
 ## Configuracion
-![](https://i.imgur.com/MwWffxl.gif)
+![](https://www.meme-arsenal.com/memes/057caceb41d243ac5211aa81aeefdab9.jpg)
 1) En el archivo de propiedades  (.. src/main/resources/application.properties) en la linea 5 configurar el token de Fixer de acuerdo al sitio https://fixer.io/
 * fixer.token=putFixerTokenHere
 
