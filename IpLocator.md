@@ -37,7 +37,8 @@ desde la raiz del proyecto (./ipLocator)
 
 1. Contenedor de base de datos postgres 
 2. Contenedor de aplicacion Iplocator basado en springBoot
- 
+ ![](https://github.com/andrumesa/ipLocator/blob/master/src/main/resources/static/images/components%20deploy.png)
+
 * se creo un handler de la cadena de responsabilidad para cada fuente de informacion 
 
 
