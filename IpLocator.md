@@ -65,7 +65,7 @@ desde la raiz del proyecto (./ipLocator)
 
 ![](https://github.com/andrumesa/ipLocator/blob/master/src/main/resources/static/images/components.png)
 
-Peticiones de servicios
+### Peticiones de servicios
 
 #### IpInfo
 
@@ -89,12 +89,8 @@ Peticiones de servicios
   "result": true,
   "message": "=>ACCEPTED:Country info retrieved=>ACCEPTED:currency Info retrieved=>ACCEPTED:Rates info retrieved"
 }`
-##### Peticiones de ejemplo
+#### Peticiones de ejemplo
 *  peticion exitosa :+1:
-
-|   |   |
-|---|---|
-|   |   |
 
 Request:
 `{`
