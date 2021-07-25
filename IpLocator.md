@@ -166,6 +166,59 @@ Respose:
   "result": false,
   "message": "=>FAILED:Can not retrieve Country Info,this ip is not valid"
 }`
+*  Peticion fallida por ip baneada: :no_good:
+
+#### bannedIp
+
+* METODO:GET
+* URL:http://localhost:8080/bannedIp
+* RESPONSE: `[
+  {
+    "idIp": 1,
+    "ip": "23.129.64.132"
+  }
+]`
+
+#### currencyByCountry
+
+* METODO:GET
+* URL:http://localhost:8080/currencyByCountry
+* RESPONSE: `[
+  {
+    "idCur": 1,
+    "country": "New Zealand",
+    "countryCode": "NZ",
+    "currency": "New Zealand Dollars",
+    "code": "NZD"
+  },
+  {
+    "idCur": 2,
+    "country": "Cook Islands",
+    "countryCode": "CK",
+    "currency": "New Zealand Dollars",
+    "code": "NZD"
+  },
+  {
+    "idCur": 3,
+    "country": "Niue",
+    "countryCode": "NU",
+    "currency": "New Zealand Dollars",
+    "code": "NZD"
+  },
+  {
+    "idCur": 4,
+    "country": "Pitcairn",
+    "countryCode": "PN",
+    "currency": "New Zealand Dollars",
+    "code": "NZD"
+  },
+  {
+    "idCur": 5,
+    "country": "Tokelau",
+    "countryCode": "TK",
+    "currency": "New Zealand Dollars",
+    "code": "NZD"
+  } . . .]`
 
 ### Test:
 ![](https://media.giphy.com/media/YH3tZjmEmjy6Y/giphy.gif)
