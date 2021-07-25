@@ -90,13 +90,13 @@ Peticiones de servicios
   "message": "=>ACCEPTED:Country info retrieved=>ACCEPTED:currency Info retrieved=>ACCEPTED:Rates info retrieved"
 }`
 ##### Peticiones de ejemplo
-peticion exitosa :+1:
+*  peticion exitosa :+1:
 `{`
   `"ip": "51.15.235.211",`
   `"content": "!"`
 `}`
 
-* respose 
+respose 
 `{
   "ip": "51.15.235.211",
   "content": "!",
