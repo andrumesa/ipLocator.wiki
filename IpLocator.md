@@ -21,7 +21,7 @@ la información del 1.
 
 ## Instalacion
 
-![](https://i.gifer.com/NRXA.gif)
+![](https://static.wixstatic.com/media/eb3945_a439959444744ccdaa1f7e52f0714f03~mv2.gif)
 
 desde la raiz del proyecto (./ipLocator)
 1. correr en la consola `mvn clean package`
