@@ -96,6 +96,22 @@ peticion exitosa :+1:
   `"content": "!"`
 `}`
 
+* respose 
+`{
+  "ip": "51.15.235.211",
+  "content": "!",
+  "isoCountryCode": "FR",
+  "countryName": "France",
+  "baseCurrency": "EUR",
+  "date": "2021-07-25T03:40:43.414+00:00",
+  "rates": {
+    "USD": 1.17713,
+    "EUR": 1.0
+  },
+  "result": true,
+  "message": "=>ACCEPTED:Country info retrieved=>ACCEPTED:currency Info retrieved=>ACCEPTED:Rates info retrieved"
+}`
+
 ### Test:
 
 #### Pruebas de carga
