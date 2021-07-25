@@ -47,6 +47,7 @@ desde la raiz del proyecto (./ipLocator)
 * Por otra parte el componente expone 3 servicios , de los cuales el mas importante ṕermite recuperar la informacion  de localizacion geografica y informacion de tazas de cambio en euros y dolares para la localizacion de la ip consultada
 * Adicionalmente expone un servicio para recuperar las ipBaneadas (almacenadas en la base de datos).
 * el tercer servicio provee la informacion de los tipos de moneda por pais .  
+* es de resaltar que se pueden agregar facilmente tantos manejadores  (LocatorHandler) como se necesiten  a la cadena de responsabilidad para agregar informacion al response de la consulta por Ip.
 
 ![](https://github.com/andrumesa/ipLocator/blob/master/src/main/resources/static/images/components.png)
 
