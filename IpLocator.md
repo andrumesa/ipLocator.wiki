@@ -42,6 +42,8 @@ desde la raiz del proyecto (./ipLocator)
 
 [ver docker-compose scripts](https://github.com/andrumesa/ipLocator/blob/master/src/main/docker/docker-compose.yml)
 
+## Arquitectura del componente
+
 * El componente requeire para su funcionamiento la base de datos  que almacena las ip baneadas y la lista de paises con los tipos de moneda por pais
 * Adicionalmente requiere  los servicios externos de http://data.fixer.io/api/latest para recuperar las tazas de cambio, y https://api.ip2country.info/ip? para recuperar la localizacion geográfica de las ip's.
 * Por otra parte el componente expone 3 servicios , de los cuales el mas importante ṕermite recuperar la informacion  de localizacion geografica y informacion de tazas de cambio en euros y dolares para la localizacion de la ip consultada
