@@ -69,10 +69,13 @@ Peticiones de servicios
   "isoCountryCode": "NL",
   "countryName": "Netherlands",
   "baseCurrency": "EUR",
-  "date": "2021-07-25T03:24:09.606+00:00",
-  "rates": null,
-  "result": false,
-  "message": "=>ACCEPTED:Country info retrieved=>ACCEPTED:currency Info retrieved=>FAILED:Can not retrieve Rates info You have not supplied a valid API Access Key. [Technical Support: support@apilayer.com]"
+  "date": "2021-07-25T03:31:06.893+00:00",
+  "rates": {
+    "USD": 1.17713,
+    "EUR": 1.0
+  },
+  "result": true,
+  "message": "=>ACCEPTED:Country info retrieved=>ACCEPTED:currency Info retrieved=>ACCEPTED:Rates info retrieved"
 }`
 
 
