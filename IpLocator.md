@@ -32,10 +32,10 @@ desde la raiz del proyecto (./ipLocator)
 * **La aplicación no pierde su estado ante un shutdown.** adicionalmente se expone un  api get (/bannedIp) enb el cual se puede revisar las ip's baneadas
 ### Arquitectura
 
-* se creo un handler de la cadena de responsabilidad para cada fuente de informacion ,![]
+* se creo un handler de la cadena de responsabilidad para cada fuente de informacion 
 * se cargo la data de "paises y tipos de moneda" en base de datos ,para evitar un llamado a un api externo. 
+![](https://github.com/andrumesa/ipLocator/blob/master/src/main/resources/static/ipLocator.png)
 
-(https://github.com/andrumesa/ipLocator/blob/master/src/main/resources/static/ipLocator.png)
 ### Test:
 [![test ](http://i3.ytimg.com/vi/TcTSqhpm80Y/hqdefault.jpg)](https://www.youtube.com/watch?v=TcTSqhpm80Y&t=151s)
 
