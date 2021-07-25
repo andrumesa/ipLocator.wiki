@@ -1,6 +1,6 @@
 ##  Funcionalidades
 
-![](https://miro.medium.com/max/800/1*G47jIQ2mP-PsiP3Qa0flcg.gif)
+![](https://github.com/andrumesa/ipLocator/blob/master/src/main/resources/static/images/funcionalidades.gif)
 
 El componente permite
 1. Dada una dirección IP, encuentra el país al que pertenece y muestra:
@@ -10,7 +10,7 @@ b. Moneda local y su cotización actual en dólares o euros.
 la información del 1.
 
 ## Configuracion
-![](https://www.meme-arsenal.com/memes/057caceb41d243ac5211aa81aeefdab9.jpg)
+![](https://github.com/andrumesa/ipLocator/blob/master/src/main/resources/static/images/configuracion.jpeg)
 1) En el archivo de propiedades  (.. src/main/resources/application.properties) en la linea 5 configurar el token de Fixer de acuerdo al sitio https://fixer.io/
 * fixer.token=putFixerTokenHere
 
@@ -21,7 +21,7 @@ la información del 1.
 
 ## Instalacion
 
-![](https://static.wixstatic.com/media/eb3945_a439959444744ccdaa1f7e52f0714f03~mv2.gif)
+![](https://github.com/andrumesa/ipLocator/blob/master/src/main/resources/static/images/instalacion.gif)
 
 desde la raiz del proyecto (./ipLocator)
 1. correr en la consola `mvn clean package`
@@ -34,7 +34,7 @@ desde la raiz del proyecto (./ipLocator)
 
 ## Documentacion técnica
 
-![](https://media.tenor.com/images/ea35674d259dadf1c016ee43e2ac9b9a/tenor.gif)
+![](https://github.com/andrumesa/ipLocator/blob/master/src/main/resources/static/images/documentacion%20tecnica.gif)
 
 ### Requerimientos no funcionales
 * **La aplicación hace uso racional de las APIs, evitando hacer llamadas innecesarias a los apis externos:** se incorporo un patron cadena de responsabilidad para realizar el procesamiento de cada llamado de los apis externos, de manera que si falla el llamado de un api, termina el flujo de procesamiento evitando hacer el llamado de los apis siguientes.
@@ -54,7 +54,7 @@ desde la raiz del proyecto (./ipLocator)
 
 ### Arquitectura del componente
 
-![](https://www.bronco6g.com/forum/attachments/tumblr_ac5a20850f83281746fa163ff30c0021_734cc12b_250-gif.82804/)
+![](https://github.com/andrumesa/ipLocator/blob/master/src/main/resources/static/images/componente.gif)
 
 * El componente requeire para su funcionamiento la base de datos  que almacena las ip baneadas y la lista de paises con los tipos de moneda por pais
 * Adicionalmente requiere  los servicios externos de http://data.fixer.io/api/latest para recuperar las tazas de cambio, y https://api.ip2country.info/ip? para recuperar la localizacion geográfica de las ip's.
@@ -234,11 +234,11 @@ Respose:
 
 
 ### Test:
-![](https://media.giphy.com/media/YH3tZjmEmjy6Y/giphy.gif)
+![](https://github.com/andrumesa/ipLocator/blob/master/src/main/resources/static/images/pruebas.gif)
 
 #### Pruebas de carga
 
-![](https://www.proyectorfantasma.com.ar/wp-content/uploads/2014/07/1.21-GIGAWATTS.gif)
+![](https://github.com/andrumesa/ipLocator/blob/master/src/main/resources/static/images/carga.gif)
 
 
 [![test ](http://i3.ytimg.com/vi/TcTSqhpm80Y/hqdefault.jpg)](https://www.youtube.com/watch?v=TcTSqhpm80Y&t=151s)
