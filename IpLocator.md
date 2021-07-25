@@ -78,7 +78,10 @@ Peticiones de servicios
   "message": "=>ACCEPTED:Country info retrieved=>ACCEPTED:currency Info retrieved=>ACCEPTED:Rates info retrieved"
 }`
 ##### Peticiones de ejemplo
-
+`{`
+  `"ip": "51.15.235.211",`
+  `"content": "!"`
+`}`
 
 ### Test:
 [![test ](http://i3.ytimg.com/vi/TcTSqhpm80Y/hqdefault.jpg)](https://www.youtube.com/watch?v=TcTSqhpm80Y&t=151s)
