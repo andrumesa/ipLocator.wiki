@@ -114,6 +114,17 @@ Respose:
   "message": "=>ACCEPTED:Country info retrieved=>ACCEPTED:currency Info retrieved=>ACCEPTED:Rates info retrieved"
 }`
 
+*  Peticion fallida por acceso gratutito al servicio que recupera tazas de cambio  :
+
+Request:
+`{`
+  `"ip": "190.156.140.46",`
+  `"content": "!"`
+`}`
+
+Respose:
+`{"ip":"190.156.140.46","content":"!","isoCountryCode":"CO","countryName":"Colombia","baseCurrency":"COP","date":"2021-07-24T19:01:42.222+00:00","rates":null,"result":false,"message":"=>ACCEPTED:Country info retrieved=>ACCEPTED:currency Info retrieved=>FAILED:Can not retrieve Rates info base_currency_access_restricted"}`
+
 ### Test:
 ![](https://media.giphy.com/media/YH3tZjmEmjy6Y/giphy.gif)
 
