@@ -53,6 +53,19 @@ desde la raiz del proyecto (./ipLocator)
 
 ![](https://github.com/andrumesa/ipLocator/blob/master/src/main/resources/static/images/components.png)
 
+Peticiones de servicios
+
+1)IpInfo
+
+-METODO:POST
+-URL:http://localhost:8080/ipInfo
+-BODY: `{
+  "ip": "5.2.69.50",
+  "content": "!"
+}`
+
+
+
 ### Test:
 [![test ](http://i3.ytimg.com/vi/TcTSqhpm80Y/hqdefault.jpg)](https://www.youtube.com/watch?v=TcTSqhpm80Y&t=151s)
 
