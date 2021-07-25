@@ -237,6 +237,7 @@ Respose:
 ![](https://github.com/andrumesa/ipLocator/blob/master/src/main/resources/static/images/pruebas.gif)
 
 Se agrego una prueba funcional en:
+![](https://github.com/andrumesa/ipLocator/blob/master/src/main/resources/static/images/funcional.png)
 
 https://github.com/andrumesa/ipLocator/blob/master/src/test/java/com/andrumes/ipLocator/controller/IpInfoControllerTest.java
 
@@ -246,6 +247,7 @@ para validar el funcionamiento del componente
 
 ![](https://github.com/andrumesa/ipLocator/blob/master/src/main/resources/static/images/carga.gif)
 
+![](https://github.com/andrumesa/ipLocator/blob/master/src/main/resources/static/images/loadtest.png)
 
 [![test ](http://i3.ytimg.com/vi/TcTSqhpm80Y/hqdefault.jpg)](https://www.youtube.com/watch?v=TcTSqhpm80Y&t=151s)
 
