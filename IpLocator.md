@@ -77,7 +77,7 @@ Peticiones de servicios
   "result": true,
   "message": "=>ACCEPTED:Country info retrieved=>ACCEPTED:currency Info retrieved=>ACCEPTED:Rates info retrieved"
 }`
-
+##### Peticiones de ejemplo
 
 
 ### Test:
