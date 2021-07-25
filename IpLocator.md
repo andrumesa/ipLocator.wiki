@@ -92,6 +92,10 @@ Peticiones de servicios
 ##### Peticiones de ejemplo
 *  peticion exitosa :+1:
 
+|   |   |
+|---|---|
+|   |   |
+
 Request:
 `{`
   `"ip": "51.15.235.211",`
