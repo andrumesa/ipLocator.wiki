@@ -33,7 +33,7 @@ desde la raiz del proyecto (./ipLocator)
 ### Arquitectura
 
 * se creo un handler de la cadena de responsabilidad para cada fuente de informacion 
-* se cargo la data de "paises y tipos de moneda" en base de datos ,para evitar un llamado a un api externo. 
+* se cargo la data de "paises y tipos de moneda" en base de datos ,para evitar un llamado a un api externo.debido a que esta informacion no es muy cambiante
 ![](https://github.com/andrumesa/ipLocator/blob/master/src/main/resources/static/ipLocator.png)
 
 ### Test:
