@@ -115,6 +115,7 @@ Respose:
 }`
 
 ### Test:
+![](https://media.giphy.com/media/YH3tZjmEmjy6Y/giphy.gif)
 
 #### Pruebas de carga
 
