@@ -62,7 +62,7 @@ Peticiones de servicios
 * BODY: `{
   "ip": "5.2.69.50",
   "content": "!"
-}`
+}`  , la propiedad content en este momento no tiene ninguna funcionalidad
 
 
 
